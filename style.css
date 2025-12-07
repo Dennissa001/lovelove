@@ -1,0 +1,64 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0a0a0a;
+color: white;
+}
+
+
+.topbar {
+width: 100%;
+background: #d00000;
+padding: 15px;
+text-align: center;
+position: sticky;
+top: 0;
+z-index: 20;
+box-shadow: 0 0 15px #ff0022;
+}
+.topbar a {
+margin: 0 15px;
+color: white;
+text-decoration: none;
+font-weight: bold;
+transition: 0.3s;
+}
+.topbar a:hover {
+text-shadow: 0 0 10px #fff;
+}
+
+
+.hero {
+background: url('https://upload.wikimedia.org/wikipedia/en/0/0c/Spiderman003.jpg');
+padding: 70px;
+text-align: center;
+background-size: cover;
+}
+.hero h1 {
+background: rgba(0,0,0,0.6);
+display: inline-block;
+padding: 15px 25px;
+border-radius: 10px;
+}
+
+
+.card {
+background: #111;
+border: 2px solid #d00000;
+margin: 20px auto;
+padding: 20px;
+border-radius: 12px;
+width: 85%;
+max-width: 800px;
+}
+
+
+/* Slider */
+.slider img {
+width: 100%;
+border-radius: 10px;
+}
+.controls button {
+padding: 10px 20px;
+background: #d00000;
+}
